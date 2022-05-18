@@ -13,10 +13,13 @@ This page has been created in order not to forget any of the necessary steps for
 - Create release
 
 ## Testing
-Some functionalities are mandatory and must be tested before release. All test are manual.
+Some functionalities are mandatory and must be tested before release. All tests are manual.
 
 - Login
 - Upload
+  - Single file
+  - Multiple files
+  - Large file
 - Create / Delete album
 - Edit / Move or update / Delete file
 
