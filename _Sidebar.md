@@ -1,8 +1,8 @@
 - How to contribute ?
 - [Development](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development)
-  - [Installation](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development/installation)
-  - [File organisation](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development/file-organisation)
-  - [Create your first page](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development/create-your-first-page)
+  - [Installation](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development#installation)
+  - [File organisation](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development#file-organisation)
+  - [Create your first page](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development#create-your-first-page)
 - [Deployment](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment)
   - [Requirements](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#requirements)
   - [Build executables](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#build-executables)
