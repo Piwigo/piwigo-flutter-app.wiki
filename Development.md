@@ -45,5 +45,58 @@ Concerning the application's file code architecture from the **lib** folder :
 - **/utils** contains constants and useful functions.
 - **/views** contains all pages of the application.
 - **/app.dart** is the root of the application.
+- **/main.dart** is the starting function of the application.
 
 # Create your first page
+
+Most of the time, when you want to add a new feature, you need to add a new page on the app.
+In Piwigo NG, all pages are defined in the folder `.../lib/views`. So start by creating a new file `/views/your_page.dart`.
+Then, in this file, create a stateful widget :
+```dart
+import 'package:flutter/material.dart';
+
+class YourPage extends StatefulWidget {
+  const YourPage({Key? key}) : super(key: key);
+
+  @override
+  State<YourPage> createState() => _YourPageState();
+}
+
+class _YourPageState extends State<YourPage> {
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold();
+  }
+}
+```
+Now you have your page, you need to implement the routing in order to use it.
+Start by adding a **routeName** argument :
+```dart
+class YourPage extends StatefulWidget {
+  const YourPage({Key? key}) : super(key: key);
+
+  static const String routeName = '/your_route';
+
+  @override
+  State<YourPage> createState() => _YourPageState();
+}
+```
+Then, go to `.../lib/app.dart`. Inside the **generateRoute** function, add the routing to your new page :
+```dart
+case YourPage.routeName:
+  return MaterialPageRoute(
+    builder: (_) => const YourPage(),
+    settings: settings,
+  );
+```
+Now all you need to do is to call this function when you want to redirect to your page.
+```dart
+Navigator.of(context).pushNamed(YourPage.routeName);
+```
+*note: if you don't have access to **context** property :
+```dart
+import 'package:piwigo_ng/app.dart';
+
+App.navigatorKey.currentState!.pushNamed(YourPage.routeName);
+```
+For more info about routing in Flutter, see [Flutter navigation and routing guide](https://docs.flutter.dev/ui/navigation).
