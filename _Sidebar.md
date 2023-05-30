@@ -8,6 +8,7 @@
   - Build executables
   - Play Store Release
   - Github Release
+  - Forums
 - Features
   - Login
   - Album management
