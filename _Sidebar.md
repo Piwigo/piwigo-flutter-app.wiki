@@ -4,6 +4,7 @@
   - File organisation
   - Create your first page
 - Deployment
+  - Requirements
   - Build executables
   - Play Store Release
   - Github Release
