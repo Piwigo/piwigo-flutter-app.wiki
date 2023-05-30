@@ -3,12 +3,12 @@
   - Installation
   - File organisation
   - Create your first page
-- Deployment
-  - Requirements
-  - Build executables
-  - Play Store Release
-  - Github Release
-  - Forums
+- [Deployment](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment)
+  - [Requirements](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#requirements)
+  - [Build executables](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#build-executables)
+  - [Play Store Release](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#play-store-release)
+  - [Github Release](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#github-release)
+  - [Forums](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#forums)
 - Features
   - Login
   - Album management
