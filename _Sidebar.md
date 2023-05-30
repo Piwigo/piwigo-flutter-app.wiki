@@ -1,0 +1,16 @@
+- How to contribute ?
+- Development
+  - Installation
+  - File organisation
+  - Create your first page
+- Deployment
+  - Build executables
+  - Play Store Release
+  - Github Release
+- Features
+  - Login
+  - Album management
+  - File management
+  - Upload
+  - Auto Upload
+- F.A.Q
