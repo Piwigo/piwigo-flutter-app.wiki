@@ -14,7 +14,7 @@ You also need to build the application in release mode, as it can throw errors t
 flutter run --release
 ```
 
-## Signature file
+## Key Store
 
 In order for the Play Store to recognize the new version being an update of Piwigo NG, you must download the keyStore file `upload-keystore.jks`. This file can be acquired from the Piwigo's development team.
 
