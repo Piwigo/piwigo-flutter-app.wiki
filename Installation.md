@@ -1,0 +1,1 @@
+How to install piwigo_flutter_app locally.
