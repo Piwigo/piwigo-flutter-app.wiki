@@ -17,8 +17,7 @@ Now you have your repository, you need to clone it :
 ```
 git clone git@github.com:YOUR_OWNER/piwigo-flutter-app.git
 ```
-
-
+Once you finished developing, you can send a request to pull your fork into this repository by submitting a [pull request](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests).
 
 For more information, see [Github fork guide](https://docs.github.com/en/get-started/quickstart/fork-a-repo).
 
