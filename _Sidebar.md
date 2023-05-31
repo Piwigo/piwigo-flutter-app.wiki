@@ -1,4 +1,4 @@
-- How to contribute ?
+- [How to contribute ?](https://github.com/Piwigo/piwigo-flutter-app/wiki/How-to-contribute)
 - [Development](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development)
   - [Installation](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development#installation)
   - [File organisation](https://github.com/Piwigo/piwigo-flutter-app/wiki/Development#file-organisation)
