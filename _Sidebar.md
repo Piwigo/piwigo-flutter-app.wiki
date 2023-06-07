@@ -9,10 +9,9 @@
   - [Play Store Release](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#play-store-release)
   - [Github Release](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#github-release)
   - [Forums](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#forums)
-- Features
+- [Features](https://github.com/Piwigo/piwigo-flutter-app/wiki/Features)
   - Login
   - Album management
-  - File management
+  - Photos management
   - Upload
   - Auto Upload
-- F.A.Q
