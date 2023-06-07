@@ -66,5 +66,11 @@ Both ways will show the actions on a bottom bar and a top right menu. It include
 # Upload
 
 In order to add images to your Piwigo from the application, you must do an upload. Upload is only available to administrators and community users.
+The upload feature can be accessed by pressing the bottom right button while inside an album, then choose either **Upload photos** or **Take a photo**.
+- **Upload Photos** will open your device's file explorer to select the ones you want to upload.
+- **Take a photo** will open the camera, to take a photo or a video.
+
+Then, you will be redirected to the **Upload** onfiguration page.
+
 
 # Auto Upload
