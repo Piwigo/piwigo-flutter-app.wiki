@@ -48,10 +48,23 @@ Some of those actions can be found inside the album, with the top right menu.
 
 # Manage photos
 
+Like the albums, administrators can do several actions to the images.
+You can have access to these actions in two ways :
+- *Image preview* : From an album, press an image thumbnail to poen it's preview.
+- *Selection mode* : From an album, long-press on an image thumbnail to trigger the selection mode. Then, press all the thumbnail you want to inclide in the selection.
 
+Both ways will show the actions on a bottom bar and a top right menu. It includes :
+- **Favorite** : Add or remove the image from your favorites. All favorites can be accessed from the top right menu on at the **root**.
+- **Share** : Share the image through another application.
+- **Download** : Download the image with it's original size.
+- **Edit** : Edit your photo's name, description (comment), privacy (see Piwigo privacy modes), and tags. In case you are editing a list of images, the name and description will be applied to all (unchanged if left blank).
+- **Move or Assign** : After choosing an album (except root), there are two options :
+  - **Move** : Removes the photos from the current album and add them to the destination.
+  - **Assign** : Link the photos to the destination album.
+- **Delete** : Photo deletion uses the same options as the albums depending on the selection.
 
 # Upload
 
-
+In order to add images to your Piwigo from the application, you must do an upload. Upload is only available to administrators and community users.
 
 # Auto Upload
