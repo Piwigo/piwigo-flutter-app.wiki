@@ -10,8 +10,8 @@
   - [Github Release](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#github-release)
   - [Forums](https://github.com/Piwigo/piwigo-flutter-app/wiki/Deployment#forums)
 - [Features](https://github.com/Piwigo/piwigo-flutter-app/wiki/Features)
-  - Login
-  - Album management
-  - Photos management
-  - Upload
-  - Auto Upload
+  - [Login](https://github.com/Piwigo/piwigo-flutter-app/wiki/Features#login)
+  - [Manage Albums](https://github.com/Piwigo/piwigo-flutter-app/wiki/Features#manage-albums)
+  - [Manage Photos](https://github.com/Piwigo/piwigo-flutter-app/wiki/Features#manage-photos)
+  - [Upload](https://github.com/Piwigo/piwigo-flutter-app/wiki/Features#upload)
+  - [Auto Upload](https://github.com/Piwigo/piwigo-flutter-app/wiki/Features#auto-upload)
