@@ -76,4 +76,20 @@ There is also an overview of the files you picked or took from your phone. You c
 
 When everything is setup, press the **Upload** button to start. The app will redirect to the upload summary page, where you can see the current progress and status of all the images that are uploading, and also cancel the upload of a specific file.
 
+Once the upload completed, you will recieve a notification with the overall status of the upload process, if it's are enabled in the settings.
+
 # Auto Upload
+
+Auto Upload is a brand new feature for Piwigo NG. It is very similar to the manual Upload, except that it is programmed to be executed in background periodically and without the intervention of the user.
+
+To set this up, go to the application settings : 
+- From the root album, press the top left button.
+- Then, in the **Upload** section, go to **Auto Upload**.
+
+In order to activate the auto upload, you need to :
+- Choose a **Source** folder from your phone.
+- Choose a **Destination** album from your Piwigo.
+- (Optionnal) Choose a frequency (hours, days, ...).
+- And then, enable the auto upload.
+
+An upload will start directly after being enabled.
