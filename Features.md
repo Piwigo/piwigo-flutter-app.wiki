@@ -12,12 +12,15 @@ If you want to log in with a specific account, fill the following fields. If you
 
 # Manage Albums
 
-Once logged in, the app will redirect to the root of your album tree.
+Once logged in, the app will redirect to the root of your album tree. Albums are represented by a card, it contains :
+- The thumbnail of the album (can be changed on the server).
+- The name.
+- The description.
+- It's content, with the number of sub-albums and images (recursive).
 
 ## Navigation
 
 Tap on an album to open it. It will show it's sub albums and images. Images are displayed in a grid, it's size can be changed from the settings.
-
 To go back to the root of your Piwigo from a sub album, simply press the bottom right grey button with the **Home** icon.
 
 ## Create album.
@@ -42,12 +45,6 @@ To show the actions on an album, swipe the card to the left, or long-press on it
   - `Delete X Photos` will delete all photos inside the album from the Piwigo. This means that if an image is present in two different albums, it will be removed from both.
 
 Some of those actions can be found inside the album, with the top right menu.
-
-Albums are represented by a card, it contains :
-- The thumbnail of the album (can be changed on the server).
-- The name.
-- The description.
-- It's content, with the number of sub-albums and images (recursive).
 
 # Manage photos
 
