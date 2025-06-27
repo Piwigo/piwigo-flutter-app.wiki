@@ -96,9 +96,9 @@ flutter build appbundle
 
 ## Github
 
-On the Play Store, we use the APK.
+On Github, we use APKs.
 ```
-flutter build apk
+flutter build apk --split-per-abi
 ```
 
 # Play store release
