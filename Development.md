@@ -100,3 +100,28 @@ import 'package:piwigo_ng/app.dart';
 App.navigatorKey.currentState!.pushNamed(YourPage.routeName);
 ```
 For more info about routing in Flutter, see [Flutter navigation and routing guide](https://docs.flutter.dev/ui/navigation).
+
+# Investigate APK issues
+
+If your apk is larger than expected you can inspect multiple step of the build process
+
+## Get verbose build process
+```
+fvm flutter build apk --verbose > build.log
+```
+
+## Get environment info
+
+```sh
+flutter doctor --verbose # Simple info
+flutter doctor -vv # Advanced logs
+```
+
+## Inspect APK with dart dev tools
+
+You can run a build with verbose that exported a size graph in `.flutter/` 
+
+```
+flutter build apk --target-platform android-arm64 --analyze-size
+dart devtools --appSizeBase=<PATH TO ANALYSIS .json>
+```
