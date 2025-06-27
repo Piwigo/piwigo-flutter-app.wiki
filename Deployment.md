@@ -141,6 +141,13 @@ To summarize :
 - Write release notes
 - Create release
 
+# Investigate build issues
+
+```
+flutter build apk --target-platform android-arm64 --analyze-size>
+dart devtools --appSizeBase=<PATH TO ANALYSIS .json>
+```
+
 # Forums
 
 Remember to write announcements on the Forums.
