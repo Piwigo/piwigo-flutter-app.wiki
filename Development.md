@@ -106,8 +106,11 @@ For more info about routing in Flutter, see [Flutter navigation and routing guid
 If your apk is larger than expected you can inspect multiple step of the build process
 
 ## Get verbose build process
+
+The command bellow can be pipped to a file (ex : > build.log) 
+
 ```
-fvm flutter build apk --verbose > build.log
+fvm flutter build apk --verbose 
 ```
 
 ## Get environment info
@@ -119,7 +122,7 @@ flutter doctor -vv # Advanced logs
 
 ## Inspect APK with dart dev tools
 
-You can run a build with verbose that exported a size graph in `.flutter/` 
+You can run a build with verbose that exported a size graph in `.flutter/` and analyse it with dart devtools
 
 ```
 flutter build apk --target-platform android-arm64 --analyze-size
